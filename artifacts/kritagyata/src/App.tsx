@@ -1,6 +1,7 @@
 import { Switch, Route, Router as WouterRouter } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { Analytics } from "@vercel/analytics/react";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import OurWork from "@/pages/OurWork";
@@ -33,6 +34,7 @@ function App() {
           <FloatingDonate />
         </WouterRouter>
       </TooltipProvider>
+      <Analytics />
     </QueryClientProvider>
   );
 }
