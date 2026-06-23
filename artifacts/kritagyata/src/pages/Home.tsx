@@ -4,6 +4,7 @@ import { motion, useInView } from "framer-motion";
 import { Heart, Users, Globe } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ParticleCanvas from "@/components/ParticleCanvas";
 import { projects, projectStats } from "@/data";
 
 function CountUp({ target, suffix = "" }: { target: number; suffix?: string }) {
@@ -60,6 +61,8 @@ export default function Home() {
               "radial-gradient(circle at 20% 50%, hsl(37,70%,58%) 0%, transparent 50%), radial-gradient(circle at 80% 20%, hsl(37,60%,45%) 0%, transparent 40%)",
           }}
         />
+
+        <ParticleCanvas />
 
         <motion.div
           className="relative z-10 flex flex-col items-center gap-8 max-w-3xl mx-auto"

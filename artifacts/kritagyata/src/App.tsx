@@ -8,6 +8,7 @@ import ProjectDetail from "@/pages/ProjectDetail";
 import JoinUs from "@/pages/JoinUs";
 import Gallery from "@/pages/Gallery";
 import FloatingDonate from "@/components/FloatingDonate";
+import IntroAnimation from "@/components/IntroAnimation";
 
 const queryClient = new QueryClient();
 
@@ -29,6 +30,7 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+          <IntroAnimation />
           <Router />
           <FloatingDonate />
         </WouterRouter>
